@@ -21,16 +21,16 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="CRMP MOBILE LAUNCHER"
+                android:text="StavRP LAUNCHER"
                 android:textColor="@color/text_primary"
-                android:textSize="22sp"
+                android:textSize="24sp"
                 android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Native Engine: libGTASA.so + libsamp.so (RakNet / C++)"
+                android:text="RolePlay Project • open.mp / CRMP 0.3.7"
                 android:textColor="@color/accent_orange"
                 android:textSize="13sp" />
         </LinearLayout>
@@ -46,7 +46,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="НИКНЕЙМ ИГРОКА (Name_Surname)"
+                android:text="НИКНЕЙМ (Name_Surname)"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -57,7 +57,7 @@
                 android:layout_height="48dp"
                 android:layout_marginTop="6dp"
                 android:background="@drawable/bg_input"
-                android:hint="Ivan_Petrov"
+                android:hint="Sergey_Vartanov"
                 android:inputType="textPersonName"
                 android:maxLength="24"
                 android:paddingStart="14dp" android:paddingEnd="14dp"
@@ -69,7 +69,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="14dp"
-                android:text="ВЫБОР СЕРВЕРА (SAMP/settings.ini)"
+                android:text="СЕРВЕР STAVRP"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -94,7 +94,7 @@
                     android:layout_height="46dp"
                     android:layout_weight="2"
                     android:background="@drawable/bg_input"
-                    android:hint="IP сервера (127.0.0.1)"
+                    android:hint="192.168.0.14"
                     android:inputType="textUri"
                     android:paddingStart="12dp" android:paddingEnd="12dp"
                     android:textColor="@color/text_primary"
@@ -129,7 +129,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="СТАТУС КЭША И БИБЛИОТЕК"
+                android:text="СТАТУС ФАЙЛОВ ИГРЫ"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -139,7 +139,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
-                android:text="Путь кэша: ..."
+                android:text="Путь: ..."
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp" />
 
@@ -148,9 +148,19 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:text="Проверка файлов GTA:SA и SAMP..."
+                android:text="Проверка файлов..."
                 android:textColor="@color/status_amber"
                 android:textSize="13sp" />
+
+            <Button
+    android:id="@+id/btnImportCache"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:layout_marginTop="12dp"
+    android:background="@drawable/bg_input"
+    android:text="ИМПОРТ GTA SA APK / ZIP КЭША"
+    android:textColor="@color/text_primary"
+    android:textSize="14sp" />
         </LinearLayout>
 
         <Button
@@ -159,7 +169,7 @@
             android:layout_height="56dp"
             android:layout_marginTop="18dp"
             android:background="@drawable/btn_primary_gradient"
-            android:text="ИГРАТЬ (ЗАПУСК LIBSAMP.SO)"
+            android:text="ИГРАТЬ НА STAVRP"
             android:textColor="@color/text_primary"
             android:textSize="16sp"
             android:textStyle="bold" />
